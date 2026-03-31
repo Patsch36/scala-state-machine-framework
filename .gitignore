@@ -1,0 +1,15 @@
+# sbt
+target/
+project/target/
+project/project/
+
+# Scala / IDE
+*.class
+*.tasty
+.bsp/
+.metals/
+.idea/
+*.iml
+
+# macOS
+.DS_Store
